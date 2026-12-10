@@ -10,5 +10,7 @@
 | Week&nbsp;1 | Fibonacci sequence using lists and loops |
 | Week&nbsp;2 | Recursive factorial calculator, min/max/average functions, and object-oriented palindrome checker |
 
-<img width="1150" height="877" alt="Screenshot 2026-12-10 120722" src="https://github.com/user-attachments/assets/9839c93e-0bb1-47b8-ad78-9743265189ef" />
+<img src="https://github.com/user-attachments/assets/9839c93e-0bb1-47b8-ad78-9743265189ef"
+     alt="Palindrome Checker"
+     style="width: 100%; height: auto !important;" /> 
 

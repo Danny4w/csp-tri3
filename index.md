@@ -32,10 +32,7 @@
 
 # About Me
 
-Hello! My name is [Daniel Bertino](https://github.com/Danny4w?tab=stars), but you can call me Danny. I love spending time outdoors, going on  hikes, and staying active with sports like basketball and soccer. Growing up, I spent my summers in Italy visiting family and traveling, which deepened my appreciation for diverse cultures. One of my favorite classes so far has been architecture and design. After taking it my freshman year, I became interested in exploring other courses with a similar focus, such as environmental science. This ultimately sparked my passion for sustainable development. I admire how thoughtful design allows us to continue innovating and advancing society while being mindful of our impact on the environment. This interest in responsible innovation led me to explore how technology can contribute to creating a better future. During my senior year, I decided to take a computer science course to better understand the role technology can play in addressing environmental challenges while developing technical skills that will become increasingly valuable in our digital world.
-
-
-
+Hello! My name is [Daniel Bertino](https://github.com/Danny4w?tab=stars), but you can call me Danny. I love spending time outdoors, going on hikes, and staying active with sports like basketball and soccer. Growing up, I spent many summers in Italy visiting family and experiencing different cultures through travel. These experiences broadened my perspective and helped shape my interests from a young age. One of my favorite classes in high school has been architecture and design. After taking it my freshman year, I became interested in pursuing courses that complemented my passion for design, including environmental science. Through this course, I developed a deeper appreciation for sustainability and the importance of finding solutions to environmental challenges.. During my senior year, I decided to take AP Computer Science Principles to explore another field where creativity, innovation, and problem-solving can contribute to a better future.
 
 
 

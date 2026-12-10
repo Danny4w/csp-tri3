@@ -4,25 +4,10 @@
 - [Direct link to Replit Project](https://replit.com/@Danny4w/csp-tri3#menu.py)
 - [Link to Main](https://github.com/Danny4w/csp-tri3/tree/main)
 
-## Week 2
-### Classy Functions
+| Week | Activities |
+|---|---|
+| Week 0 | Java classes and Python menu implementation |
+| Week 1 | Fibonacci sequence using lists and loops |
+| Week 2 | Recursive factorial calculator, min/max/average functions, and object-oriented palindrome checker|
 
-<div class="row justify-content-center" style="margin: 2%;">
-    <iframe height="1000px" width="700px" src="https://replit.com/@Danny4w/csp-tri3?lite=true#week2/factorial.py"></iframe>
-</div>
-
-## Week 1
-### Lists & Loops
-
-<div class="row justify-content-center" style="margin: 2%;">
-    <iframe height="1000px" width="700px" src="https://replit.com/@Danny4w/csp-tri3?lite=true#week1/fibill.py"></iframe>
-</div>
-
-
-## Week 0
-### Python Menu
-
-<div class="row justify-content-center" style="margin: 2%;">
-    <iframe height="1000px" width="700px" src="https://replit.com/@Danny4w/csp-tri3?lite=true#week0/menu.py"></iframe>
-</div>
-
+<img width="800" height="600" alt="Screenshot 2026-12-10 120722" src="https://github.com/user-attachments/assets/f3d0954c-2af1-4497-b17f-e1110ad9f4a0" />

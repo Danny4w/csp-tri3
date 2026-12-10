@@ -6,8 +6,9 @@
 
 | Week | Activities |
 |---|---|
-| Week 0 | Java classes and Python menu implementation |
-| Week 1 | Fibonacci sequence using lists and loops |
-| Week 2 | Recursive factorial calculator, min/max/average functions, and object-oriented palindrome checker|
+| Week&nbsp;0 | Java classes and Python menu implementation |
+| Week&nbsp;1 | Fibonacci sequence using lists and loops |
+| Week&nbsp;2 | Recursive factorial calculator, min/max/average functions, and object-oriented palindrome checker |
 
-<img width="800" height="600" alt="Screenshot 2026-12-10 120722" src="https://github.com/user-attachments/assets/f3d0954c-2af1-4497-b17f-e1110ad9f4a0" />
+<img width="1150" height="877" alt="Screenshot 2026-12-10 120722" src="https://github.com/user-attachments/assets/9839c93e-0bb1-47b8-ad78-9743265189ef" />
+

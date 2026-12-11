@@ -2,7 +2,7 @@
 
 # My GitHub Pages
 
-AP Computer Science Principles @DNHS
+*AP Computer Science Principles @DNHS*
 
 [![Visit Website](https://img.shields.io/badge/Visit_Website-238636?style=for-the-badge&logo=github&logoColor=white)](https://danny4w.github.io/csp-tri3/)
 

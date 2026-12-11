@@ -23,7 +23,7 @@ Developed in Replit • [Link to Main](https://github.com/Danny4w/csp-tri3/tree/
     <br>
     <strong>Fibonacci, Lists &amp; Loops</strong>
     <br>
-    Recursive Fibonacci calculator, lists, and loops.
+    Recursive Fibonacci, lists, and loops.
   </div>
 
   <div style="position: relative;">
@@ -32,7 +32,7 @@ Developed in Replit • [Link to Main](https://github.com/Danny4w/csp-tri3/tree/
     <br>
     <strong>Recursion &amp; Object-Oriented Programming</strong>
     <br>
-    Recursive factorial calculator, min/max/average functions, and object-oriented palindrome checker.
+    Factorial calculator, min/max/average functions, and object-oriented palindrome checker.
   </div>
 
 </div>

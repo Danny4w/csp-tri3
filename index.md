@@ -31,7 +31,7 @@ typeWriter();
  
  | PBL Sponsor |
  | ----------- |
- | Tri 3 [Click to View Team Repository](https://github.com/GavinYWu/kylies-disciples2)|
+ | Tri 3 [Student Organization Website](https://github.com/GavinYWu/kylies-disciples2)|
 
 # PBL Project TimeBox
 

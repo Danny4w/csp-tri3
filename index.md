@@ -2,10 +2,10 @@
 
 # Welcome to my GitHub Pages
 
-<p id="typing" style="font-style: italic;"></p>
+<p id="typing" style="font-style: italic; color: inherit;"></p>
 
 <script>
-const text = "A collection of things I worked on during AP Computer Science Principles";
+const text = "A collection of things I worked on during AP Computer Science Principles.";
 let i = 0;
 
 function typeWriter() {

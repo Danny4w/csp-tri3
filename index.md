@@ -3,7 +3,7 @@
 # Welcome to my GitHub Pages
 
 <p id="typing" style="font-style: italic; color: #783249;">
-A collection of things I worked on during AP Computer Science Principles (2021-2022)
+A collection of things I worked on during AP CSP (2021-2022)
 </p>
 
 <script>
@@ -33,7 +33,7 @@ typeWriter();
  | ----------- |
  | Tri 3 [Click to View Team Repository](https://github.com/GavinYWu/kylies-disciples2)|
 
-# Trimester 3 TimeBox
+# PBL Project TimeBox
 
 | Week      | Review Ticket | Replit Runtimes & Assignments |
 | ----------- | ----------- | ----------- |

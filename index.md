@@ -2,7 +2,22 @@
 
 # Welcome to my GitHub Pages
 
-*A collection of things I worked on during AP Computer Science Principles*
+<p id="typing" style="font-style: italic;"></p>
+
+<script>
+const text = "A collection of things I worked on during AP Computer Science Principles";
+let i = 0;
+
+function typeWriter() {
+  if (i < text.length) {
+    document.getElementById("typing").textContent += text.charAt(i);
+    i++;
+    setTimeout(typeWriter, 35);
+  }
+}
+
+typeWriter();
+</script>
 
  | Website Development |
  | ----------- |

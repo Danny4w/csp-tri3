@@ -2,8 +2,6 @@
 
 # Welcome to my GitHub Pages
 
-# Welcome to my GitHub Pages
-
 <p id="typing" style="font-style: italic;"></p>
 
 <script>

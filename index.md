@@ -2,13 +2,14 @@
 
 # Welcome to my GitHub Pages
 
-<p id="typing" style="font-style: italic;"></p>
+<p id="typing" style="font-style: italic; color: #783249;">
+A collection of things I worked on during AP Computer Science Principles.
+</p>
 
 <script>
-const text = "A collection of things I worked on during AP Computer Science Principles.";
 const subtitle = document.getElementById("typing");
-
-subtitle.style.color = getComputedStyle(document.querySelector("h1")).color;
+const text = subtitle.textContent.trim();
+subtitle.textContent = "";
 
 let i = 0;
 

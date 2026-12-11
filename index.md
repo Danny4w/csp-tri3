@@ -1,6 +1,8 @@
 {% include navigation.html %}
 
-# Welcome to my Github Pages
+# Welcome to my GitHub Pages
+
+*A collection of things I worked on during AP Computer Science Principles*
 
  | Website Development |
  | ----------- |

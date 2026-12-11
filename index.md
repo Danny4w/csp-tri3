@@ -17,7 +17,7 @@ function typeWriter() {
   if (i < text.length) {
     subtitle.textContent += text.charAt(i);
     i++;
-    setTimeout(typeWriter, 35);
+    setTimeout(typeWriter, 50);
   }
 }
 

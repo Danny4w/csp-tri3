@@ -4,12 +4,12 @@
 
  | Website Development |
  | ----------- |
- | [Wonders of the World](https://github.com/KylieScharf/newportfolio)|
- | [Cultural Atlas](https://github.com/jar04/flask_portfolio)| 
+ | Tri 1 [Wonders of the World](https://github.com/KylieScharf/newportfolio)|
+ | Tri 2 [Cultural Atlas](https://github.com/jar04/flask_portfolio)| 
  
  | PBL Sponsor |
  | ----------- |
- | [Click to View Team Repository](https://github.com/GavinYWu/kylies-disciples2)|
+ | Tri 3 [Click to View Team Repository](https://github.com/GavinYWu/kylies-disciples2)|
 
 # TimeBox
 

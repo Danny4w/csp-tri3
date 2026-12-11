@@ -23,14 +23,14 @@ Developed in Replit • [Link to Main](https://github.com/Danny4w/csp-tri3/tree/
     <br>
     <strong>Fibonacci, Lists &amp; Loops</strong>
     <br>
-    Recursive Fibonacci, lists, and loops.
+    Recursive Fibonacci and an “About Me” exercise incorporating lists and loops.
   </div>
 
   <div style="position: relative;">
     <span style="position: absolute; left: -37px; top: 0; background: #84354c; color: white; border-radius: 50%; width: 24px; height: 24px; text-align: center; line-height: 24px; font-weight: bold; font-family: Arial, sans-serif;">2</span>
     <small style="color: #84354c; font-weight: bold; letter-spacing: 1px; font-family: Arial, sans-serif;">WEEK 2</small>
     <br>
-    <strong>Recursion &amp; Object-Oriented Programming</strong>
+    <strong>Math Functions &amp; Object-Oriented Programming</strong>
     <br>
     Factorial calculator, min/max/average functions, and object-oriented palindrome checker.
   </div>

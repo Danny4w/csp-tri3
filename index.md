@@ -2,7 +2,7 @@
 
 # Welcome to my GitHub Pages
 
-<p id="typing" style="font-style: italic; color: #783249;">
+<p id="typing" style="font-style: italic; font-weight: bold; text-align: center; color: #783249;">
 A collection of things I worked on during AP CSP (2021-2022)
 </p>
 

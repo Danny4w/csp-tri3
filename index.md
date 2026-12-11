@@ -2,15 +2,21 @@
 
 # Welcome to my GitHub Pages
 
-<p id="typing" style="font-style: italic; color: inherit;"></p>
+# Welcome to my GitHub Pages
+
+<p id="typing" style="font-style: italic;"></p>
 
 <script>
 const text = "A collection of things I worked on during AP Computer Science Principles.";
+const subtitle = document.getElementById("typing");
+
+subtitle.style.color = getComputedStyle(document.querySelector("h1")).color;
+
 let i = 0;
 
 function typeWriter() {
   if (i < text.length) {
-    document.getElementById("typing").textContent += text.charAt(i);
+    subtitle.textContent += text.charAt(i);
     i++;
     setTimeout(typeWriter, 35);
   }

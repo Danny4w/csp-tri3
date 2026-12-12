@@ -28,10 +28,13 @@ typeWriter();
 table {
     width: 100%;
     border-collapse: collapse;
+    margin: 8px 0;
 }
 
-th, td {
-    padding: 10px 12px;
+table th,
+table td {
+    padding: 4px 8px;
+    line-height: 1.4;
     vertical-align: middle;
 }
 

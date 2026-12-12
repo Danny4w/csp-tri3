@@ -65,10 +65,10 @@ td:nth-child(2) {
 | Week 2 | [Week 2 Ticket](https://github.com/Danny4w/csp-tri3/issues/3) | Factorial, Math Function & Palindrome |
 | Week 3 | [Week 3 Ticket](https://github.com/Danny4w/csp-tri3/issues/4) | PBL Sponsor Work; [Python Tangibles on Crossover Replit](https://github.com/kiannp44/kianpcsp/commits?author=Danny4w) |
 | Week 4 | [Week 4 Ticket](https://github.com/Danny4w/csp-tri3/issues/5) | [Create Task](https://danny4w.github.io/csp-tri3/Create-Task-Project) |
-| Week 5–7 | — | PBL Sponsor Work; [AP Prep](https://danny4w.github.io/csp-tri3/Planning) |
-| Week 8–11 | [Last Ticket](https://github.com/GavinYWu/kylies-disciples2/issues/18) | [PBL through N@tM](https://github.com/GavinYWu/kylies-disciples2/graphs/contributors) |
+| Week 5–7 | [Weeks 5-7 Tickets](https://github.com/Danny4w/csp-tri3/issues/5) | PBL Sponsor Work; [AP Prep](https://danny4w.github.io/csp-tri3/Planning) |
+| Week 8–11 | [Final Ticket](https://github.com/GavinYWu/kylies-disciples2/issues/18) | [PBL through N@tM!](https://github.com/GavinYWu/kylies-disciples2/graphs/contributors) |
 
-
+*N@tM (Night at the Museum) is a recurring school-wide event where we showcased our PBL project to sponsors, fellow students, and visitors.*
 
 
 

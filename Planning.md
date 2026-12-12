@@ -469,7 +469,9 @@
 </script>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/bbae6fa4-2f34-411f-ba89-1ca33a1f02e3"
+  <img src="https://github.com/user-attachments/assets/685d9328-885d-4935-a768-11e044aff279"
        alt="Web Design and Development"
        style="width: 100%; height: auto; border-radius: 6px;" />
 </p>
+
+

@@ -1,6 +1,6 @@
-# Web Design Topics
+{% include navigation.html %}
 
-Based on College Board lectures
+# Web Design Topics
 
 <style>
 .web-browser {
@@ -11,7 +11,7 @@ Based on College Board lectures
   margin: 24px 0;
 }
 
-.browser-toolbar {
+.web-browser .browser-toolbar {
   display: flex;
   align-items: center;
   gap: 6px;
@@ -19,14 +19,14 @@ Based on College Board lectures
   padding: 12px;
 }
 
-.browser-dot {
+.web-browser .browser-dot {
   width: 11px;
   height: 11px;
   border-radius: 50%;
   flex-shrink: 0;
 }
 
-.browser-address {
+.web-browser .browser-address {
   flex: 1;
   background: #f5f1e6;
   border-radius: 4px;
@@ -38,14 +38,14 @@ Based on College Board lectures
   color: #75695e;
 }
 
-.browser-tabs {
+.web-browser .browser-tabs {
   display: flex;
   gap: 4px;
   padding: 8px 8px 0;
   background: #e4ded2;
 }
 
-.browser-tab {
+.web-browser .browser-tab {
   flex: 1;
   padding: 12px 8px;
   border: none;
@@ -59,30 +59,30 @@ Based on College Board lectures
   transition: background 0.2s, color 0.2s;
 }
 
-.browser-tab:hover {
+.web-browser .browser-tab:hover {
   background: #eee8dc;
   color: #783249;
 }
 
-.browser-tab.active {
+.web-browser .browser-tab.active {
   background: #f5f1e6;
   color: #783249;
 }
 
-.browser-content {
+.web-browser .browser-content {
   padding: 24px 20px;
 }
 
-.browser-topic {
+.web-browser .browser-topic {
   display: none;
 }
 
-.browser-topic.active {
+.web-browser .browser-topic.active {
   display: block;
-  animation: topicFade 0.35s ease;
+  animation: apTopicFade 0.35s ease;
 }
 
-@keyframes topicFade {
+@keyframes apTopicFade {
   from {
     opacity: 0;
     transform: translateY(5px);
@@ -93,7 +93,7 @@ Based on College Board lectures
   }
 }
 
-.browser-week {
+.web-browser .browser-week {
   color: #783249;
   font-family: Arial, sans-serif;
   font-size: 12px;
@@ -102,13 +102,13 @@ Based on College Board lectures
   margin-bottom: 5px;
 }
 
-.browser-topic-title {
+.web-browser .browser-topic-title {
   font-size: 20px;
   font-weight: bold;
   color: #40362e;
 }
 
-.browser-illustration {
+.web-browser .browser-illustration {
   background-color: #eee8db;
   background-image:
     linear-gradient(#d9d0bf55 1px, transparent 1px),
@@ -120,38 +120,44 @@ Based on College Board lectures
   overflow: hidden;
 }
 
-.browser-illustration svg {
+.web-browser .browser-illustration svg {
   display: block;
   width: 100%;
   height: auto;
 }
 
-.art-float {
-  animation: artFloat 3s ease-in-out infinite;
+.web-browser .art-float {
+  animation: apArtFloat 3s ease-in-out infinite;
 }
 
-.art-dash {
+.web-browser .art-dash {
   stroke-dasharray: 5 6;
-  animation: artMove 1.2s linear infinite;
+  animation: apArtMove 1.2s linear infinite;
 }
 
-.art-pulse {
-  animation: artPulse 2s ease-in-out infinite;
+.web-browser .art-pulse {
+  animation: apArtPulse 2s ease-in-out infinite;
 }
 
-@keyframes artFloat {
-  50% { transform: translateY(-5px); }
+@keyframes apArtFloat {
+  50% {
+    transform: translateY(-5px);
+  }
 }
 
-@keyframes artMove {
-  to { stroke-dashoffset: -22; }
+@keyframes apArtMove {
+  to {
+    stroke-dashoffset: -22;
+  }
 }
 
-@keyframes artPulse {
-  50% { opacity: 0.4; }
+@keyframes apArtPulse {
+  50% {
+    opacity: 0.4;
+  }
 }
 
-.browser-review {
+.web-browser .browser-review {
   display: block;
   border-top: 1px solid #d8d2c5;
   padding-top: 15px;
@@ -160,11 +166,11 @@ Based on College Board lectures
   transition: color 0.2s;
 }
 
-.browser-review:hover {
+.web-browser .browser-review:hover {
   color: #783249;
 }
 
-.browser-status {
+.web-browser .browser-status {
   display: flex;
   justify-content: space-between;
   background: #e4ded2;
@@ -174,7 +180,7 @@ Based on College Board lectures
   font-size: 11px;
 }
 
-.browser-ready {
+.web-browser .browser-ready {
   color: #658561;
 }
 
@@ -186,33 +192,41 @@ Based on College Board lectures
 }
 </style>
 
-<div class="web-browser">
+<div class="web-browser" id="ap-prep-browser">
 
+  <!-- Browser Toolbar -->
   <div class="browser-toolbar">
     <span class="browser-dot" style="background:#df7279;"></span>
     <span class="browser-dot" style="background:#e5ba68;"></span>
     <span class="browser-dot" style="background:#8eaa88;"></span>
-    <div class="browser-address" id="browser-address">
+    <div class="browser-address">
       web-design/week-5
     </div>
   </div>
 
+  <!-- Browser Tabs -->
   <div class="browser-tabs">
-    <button class="browser-tab active" onclick="switchWeek(5, this)">Week 5</button>
-    <button class="browser-tab" onclick="switchWeek(6, this)">Week 6</button>
-    <button class="browser-tab" onclick="switchWeek(7, this)">Week 7</button>
+    <button type="button" class="browser-tab active" data-week="5">Week 5</button>
+    <button type="button" class="browser-tab" data-week="6">Week 6</button>
+    <button type="button" class="browser-tab" data-week="7">Week 7</button>
   </div>
 
   <div class="browser-content">
 
     <!-- WEEK 5: CREATIVE DEVELOPMENT -->
 
-    <div class="browser-topic active" id="browser-week-5">
+    <div class="browser-topic active" data-topic="5">
       <div class="browser-week">WEEK 5</div>
       <div class="browser-topic-title">Creative Development</div>
 
       <div class="browser-illustration">
-        <svg viewBox="0 0 400 175" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#783249" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+        <svg viewBox="0 0 400 175"
+             xmlns="http://www.w3.org/2000/svg"
+             fill="none"
+             stroke="#783249"
+             stroke-width="1.7"
+             stroke-linecap="round"
+             stroke-linejoin="round">
 
           <!-- Lightbulb -->
           <g class="art-float">
@@ -222,7 +236,7 @@ Based on College Board lectures
             <path d="M85 99V75l-8-8m8 8 8-8"/>
           </g>
 
-          <!-- Animated connection -->
+          <!-- Animated Connection -->
           <path class="art-dash" d="M126 76H157"/>
           <path d="M151 71l6 5-6 5"/>
 
@@ -232,11 +246,11 @@ Based on College Board lectures
           <path d="M179 78h23v24h-23z"/>
           <path d="M210 78h21m-21 8h21m-21 8h14"/>
 
-          <!-- Animated connection -->
+          <!-- Animated Connection -->
           <path class="art-dash" d="M252 76h31"/>
           <path d="M277 71l6 5-6 5"/>
 
-          <!-- Code window -->
+          <!-- Code Window -->
           <rect x="292" y="40" width="79" height="70" rx="5" fill="#f5f1e6"/>
           <path d="M292 54h79"/>
           <path d="M316 70l-10 10 10 10"/>
@@ -246,7 +260,9 @@ Based on College Board lectures
           <circle cx="308" cy="47" r="1"/>
 
           <!-- Labels -->
-          <g fill="#75695e" stroke="none" font-family="monospace" font-size="11" text-anchor="middle">
+          <g fill="#75695e" stroke="none"
+             font-family="monospace" font-size="11"
+             text-anchor="middle">
             <text x="85" y="143">IDEA</text>
             <text x="205" y="143">DESIGN</text>
             <text x="332" y="143">DEVELOP</text>
@@ -255,27 +271,36 @@ Based on College Board lectures
         </svg>
       </div>
 
-      <a class="browser-review" href="https://github.com/GavinYWu/kylies-disciples2/issues/7#issue-1209094038" target="_blank" rel="noopener noreferrer">
+      <a class="browser-review"
+         href="https://github.com/GavinYWu/kylies-disciples2/issues/7#issue-1209094038"
+         target="_blank"
+         rel="noopener noreferrer">
         Review Ticket / Score ↗
       </a>
     </div>
 
     <!-- WEEK 6: COMPUTER SYSTEMS & NETWORKS -->
 
-    <div class="browser-topic" id="browser-week-6">
+    <div class="browser-topic" data-topic="6">
       <div class="browser-week">WEEK 6</div>
       <div class="browser-topic-title">Computer Systems &amp; Networks</div>
 
       <div class="browser-illustration">
-        <svg viewBox="0 0 400 175" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#783249" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+        <svg viewBox="0 0 400 175"
+             xmlns="http://www.w3.org/2000/svg"
+             fill="none"
+             stroke="#783249"
+             stroke-width="1.7"
+             stroke-linecap="round"
+             stroke-linejoin="round">
 
-          <!-- Animated network connections -->
+          <!-- Animated Network Connections -->
           <g stroke="#8eaa88" class="art-dash">
             <path d="M75 55L200 87 325 55"/>
             <path d="M75 125L200 87 325 125"/>
           </g>
 
-          <!-- Central server -->
+          <!-- Central Server -->
           <rect x="175" y="66" width="50" height="42" rx="5" fill="#e1d0c4"/>
           <path d="M184 79h32m-32 9h32m-32 9h32"/>
           <circle class="art-pulse" cx="211" cy="79" r="2" fill="#658561" stroke="none"/>
@@ -309,34 +334,49 @@ Based on College Board lectures
             <path d="M8 8h44v19H8z" stroke="#b8aa99"/>
           </g>
 
-          <text x="200" y="135" text-anchor="middle" fill="#75695e" stroke="none" font-family="monospace" font-size="11">
+          <text x="200" y="135"
+                text-anchor="middle"
+                fill="#75695e"
+                stroke="none"
+                font-family="monospace"
+                font-size="11">
             CONNECTED NETWORK
           </text>
 
         </svg>
       </div>
 
-      <a class="browser-review" href="https://github.com/GavinYWu/kylies-disciples2/issues/7#issuecomment-1104340873" target="_blank" rel="noopener noreferrer">
+      <a class="browser-review"
+         href="https://github.com/GavinYWu/kylies-disciples2/issues/7#issuecomment-1104340873"
+         target="_blank"
+         rel="noopener noreferrer">
         Review Ticket / Score ↗
       </a>
     </div>
 
     <!-- WEEK 7: IMPACT OF COMPUTING -->
 
-    <div class="browser-topic" id="browser-week-7">
+    <div class="browser-topic" data-topic="7">
       <div class="browser-week">WEEK 7</div>
       <div class="browser-topic-title">Impact of Computing</div>
 
       <div class="browser-illustration">
-        <svg viewBox="0 0 400 175" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#783249" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+        <svg viewBox="0 0 400 175"
+             xmlns="http://www.w3.org/2000/svg"
+             fill="none"
+             stroke="#783249"
+             stroke-width="1.7"
+             stroke-linecap="round"
+             stroke-linejoin="round">
 
           <!-- Globe -->
           <circle cx="200" cy="85" r="51" fill="#e3e6d7"/>
           <ellipse cx="200" cy="85" rx="24" ry="51"/>
           <path d="M149 85h102M159 55h82M159 115h82"/>
 
-          <!-- Orbital connection -->
-          <ellipse cx="200" cy="85" rx="116" ry="67" stroke="#b4a08d" stroke-dasharray="4 5"/>
+          <!-- Orbital Connection -->
+          <ellipse cx="200" cy="85" rx="116" ry="67"
+                   stroke="#b4a08d" stroke-dasharray="4 5"/>
 
           <!-- Communication -->
           <g class="art-float">
@@ -363,48 +403,73 @@ Based on College Board lectures
             <path d="M299 127h18m-9-9v18"/>
           </g>
 
-          <text x="200" y="164" text-anchor="middle" fill="#75695e" stroke="none" font-family="monospace" font-size="11">
+          <text x="200" y="164"
+                text-anchor="middle"
+                fill="#75695e"
+                stroke="none"
+                font-family="monospace"
+                font-size="11">
             TECHNOLOGY &amp; SOCIETY
           </text>
 
         </svg>
       </div>
 
-      <a class="browser-review" href="YOUR-WEEK-7-LINK" target="_blank" rel="noopener noreferrer">
+      <a class="browser-review"
+         href="https://github.com/GavinYWu/kylies-disciples2/issues/7#issuecomment-1104341057"
+         target="_blank"
+         rel="noopener noreferrer">
         Review Ticket / Score ↗
       </a>
     </div>
 
   </div>
 
+  <!-- Browser Status Bar -->
   <div class="browser-status">
     <span><span class="browser-ready">●</span> Ready</span>
-    <span id="browser-counter">1 of 3 topics</span>
+    <span class="browser-counter">1 of 3 topics</span>
   </div>
 
 </div>
 
 <script>
-function switchWeek(week, button) {
-  const browser = button.closest(".web-browser");
+(function () {
+  const browser = document.getElementById("ap-prep-browser");
 
-  browser.querySelectorAll(".browser-tab").forEach(tab => {
-    tab.classList.remove("active");
+  if (!browser) return;
+
+  const tabs = browser.querySelectorAll(".browser-tab");
+  const topics = browser.querySelectorAll(".browser-topic");
+  const address = browser.querySelector(".browser-address");
+  const counter = browser.querySelector(".browser-counter");
+
+  tabs.forEach(function (button) {
+    button.addEventListener("click", function () {
+      const week = button.dataset.week;
+
+      tabs.forEach(function (tab) {
+        tab.classList.remove("active");
+      });
+
+      topics.forEach(function (topic) {
+        topic.classList.toggle(
+          "active",
+          topic.dataset.topic === week
+        );
+      });
+
+      button.classList.add("active");
+
+      address.textContent = "web-design/week-" + week;
+      counter.textContent = (Number(week) - 4) + " of 3 topics";
+    });
   });
-
-  browser.querySelectorAll(".browser-topic").forEach(topic => {
-    topic.classList.remove("active");
-  });
-
-  button.classList.add("active");
-
-  browser.querySelector("#browser-week-" + week)
-    .classList.add("active");
-
-  browser.querySelector("#browser-address").textContent =
-    "web-design/week-" + week;
-
-  browser.querySelector("#browser-counter").textContent =
-    (week - 4) + " of 3 topics";
-}
+})();
 </script>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/bbae6fa4-2f34-411f-ba89-1ca33a1f02e3"
+       alt="Web Design and Development"
+       style="width: 100%; height: auto; border-radius: 6px;" />
+</p>

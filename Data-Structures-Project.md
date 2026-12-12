@@ -163,6 +163,10 @@
 
 </div>
 
+<h2 style="text-align: center; margin-top: 35px; margin-bottom: 20px;">
+  Code Examples
+</h2>
+
 <!-- Object-Oriented Programming -->
 
 <p align="center">
@@ -186,7 +190,7 @@
            style="width: 100%; height: auto;">
     </a>
     <br>
-    <em>Recursive Fibonacci — Code</em>
+    <em>Fibonacci Snippet</em>
   </div>
 
   <div style="flex: 400; min-width: 0; text-align: center;">
@@ -196,7 +200,7 @@
            style="width: 100%; height: auto;">
     </a>
     <br>
-    <em>Recursive Fibonacci — Output</em>
+    <em>Console Output</em>
   </div>
 
 </div>

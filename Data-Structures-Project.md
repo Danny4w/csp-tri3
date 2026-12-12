@@ -1,6 +1,6 @@
 {% include navigation.html %}
 
-# Data Structures & Programming
+<h1 style="text-align: center;">Learning Timeline</h1>
 
 <p style="text-align: center;">
   Developed in Replit •
@@ -8,16 +8,14 @@
      target="_blank" rel="noopener noreferrer">Link to Main</a>
 </p>
 
-## Learning Timeline
-
 <style>
 .learning-timeline {
   position: relative;
-  margin: 25px 0 25px 12px;
+  margin: 30px 0 30px 12px;
   padding-left: 24px;
 }
 
-/* Vertical timeline */
+/* Animated vertical line */
 .learning-timeline::before {
   content: "";
   position: absolute;
@@ -27,6 +25,7 @@
   width: 2px;
   background: #b9a69d;
   transform-origin: top;
+  animation: learningLineDraw 2s ease both;
 }
 
 /* Timeline entries */
@@ -35,6 +34,8 @@
   margin-bottom: 24px;
   color: #40362e;
   line-height: 1.5;
+  animation: learningEntryReveal 0.8s ease both;
+  animation-delay: var(--delay);
 }
 
 .learning-timeline .timeline-entry:last-child {
@@ -85,26 +86,7 @@
   font-size: 15px;
 }
 
-/* Prepare scroll animation */
-.learning-timeline.timeline-pending::before {
-  transform: scaleY(0);
-}
-
-.learning-timeline.timeline-pending .timeline-entry {
-  opacity: 0;
-}
-
-/* Activate animations */
-.learning-timeline.timeline-visible::before {
-  animation: learningLineDraw 1.6s ease both;
-}
-
-.learning-timeline.timeline-visible .timeline-entry {
-  animation: learningEntryReveal 0.65s ease both;
-  animation-delay: var(--delay);
-}
-
-/* Draw vertical line */
+/* Draw timeline */
 @keyframes learningLineDraw {
   from {
     transform: scaleY(0);
@@ -114,11 +96,11 @@
   }
 }
 
-/* Fade and slide entries into view */
+/* Reveal each week */
 @keyframes learningEntryReveal {
   from {
     opacity: 0;
-    transform: translateX(12px);
+    transform: translateX(15px);
   }
   to {
     opacity: 1;
@@ -141,10 +123,10 @@
 }
 </style>
 
-<div class="learning-timeline" id="learning-timeline">
+<div class="learning-timeline">
 
   <!-- Week 0 -->
-  <div class="timeline-entry" style="--delay: 0.15s;">
+  <div class="timeline-entry" style="--delay: 0.2s;">
     <span class="timeline-number">0</span>
     <div class="timeline-week">WEEK 0</div>
     <div class="timeline-title">
@@ -156,7 +138,7 @@
   </div>
 
   <!-- Week 1 -->
-  <div class="timeline-entry" style="--delay: 0.65s;">
+  <div class="timeline-entry" style="--delay: 0.8s;">
     <span class="timeline-number">1</span>
     <div class="timeline-week">WEEK 1</div>
     <div class="timeline-title">
@@ -168,7 +150,7 @@
   </div>
 
   <!-- Week 2 -->
-  <div class="timeline-entry" style="--delay: 1.15s;">
+  <div class="timeline-entry" style="--delay: 1.4s;">
     <span class="timeline-number">2</span>
     <div class="timeline-week">WEEK 2</div>
     <div class="timeline-title">
@@ -181,25 +163,40 @@
 
 </div>
 
-<script>
-(function () {
-  const timeline = document.getElementById("learning-timeline");
+<!-- Object-Oriented Programming -->
 
-  if (!timeline || !("IntersectionObserver" in window)) return;
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/1bad996d-a833-474b-8273-cb4adb4d05aa">
+    <img src="https://github.com/user-attachments/assets/1bad996d-a833-474b-8273-cb4adb4d05aa"
+         alt="Object-Oriented Palindrome Checker"
+         style="width: 100%; height: auto;">
+  </a>
+  <br>
+  <em>Object-oriented palindrome implementation</em>
+</p>
 
-  const observer = new IntersectionObserver(function (entries) {
-    entries.forEach(function (entry) {
-      if (entry.isIntersecting) {
-        timeline.classList.remove("timeline-pending");
-        timeline.classList.add("timeline-visible");
-        observer.unobserve(timeline);
-      }
-    });
-  }, {
-    threshold: 0.15
-  });
+<!-- Fibonacci Calculator and Output -->
 
-  timeline.classList.add("timeline-pending");
-  observer.observe(timeline);
-})();
-</script>
+<div style="display: flex; gap: 12px; align-items: flex-start; margin-top: 25px;">
+
+  <div style="flex: 595; min-width: 0; text-align: center;">
+    <a href="https://github.com/user-attachments/assets/4e677b44-8de6-4018-b5ed-606e74095de3">
+      <img src="https://github.com/user-attachments/assets/4e677b44-8de6-4018-b5ed-606e74095de3"
+           alt="Recursive Fibonacci Calculator"
+           style="width: 100%; height: auto;">
+    </a>
+    <br>
+    <em>Recursive Fibonacci — Code</em>
+  </div>
+
+  <div style="flex: 400; min-width: 0; text-align: center;">
+    <a href="https://github.com/user-attachments/assets/bdbf429d-78fe-44c8-b30e-44cb7ea0a962">
+      <img src="https://github.com/user-attachments/assets/bdbf429d-78fe-44c8-b30e-44cb7ea0a962"
+           alt="Fibonacci Calculator Output"
+           style="width: 100%; height: auto;">
+    </a>
+    <br>
+    <em>Recursive Fibonacci — Output</em>
+  </div>
+
+</div>

@@ -24,6 +24,26 @@ function typeWriter() {
 typeWriter();
 </script>
 
+<style>
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 10px 12px;
+    vertical-align: middle;
+}
+
+th:nth-child(1),
+td:nth-child(1),
+th:nth-child(2),
+td:nth-child(2) {
+    white-space: nowrap;
+    width: 1%;
+}
+</style>
+
  | Website Development |
  | ----------- |
  | Tri 1 [Wonders of the World](https://github.com/KylieScharf/newportfolio)|

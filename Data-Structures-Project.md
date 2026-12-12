@@ -161,6 +161,18 @@
     </div>
   </div>
 
+  <!-- Week 3 -->
+  <div class="timeline-entry" style="--delay: 2.0s;">
+    <span class="timeline-number">3</span>
+    <div class="timeline-week">WEEK 3</div>
+    <div class="timeline-title">
+      Crossover Collaboration
+    </div>
+    <div class="timeline-description">
+      Hands-on programming in classmates’ Replit projects, suggesting improvements and contributing code.
+    </div>
+  </div>
+
 </div>
 
 <h2 style="text-align: center; margin-top: 35px; margin-bottom: 20px;">
